@@ -1,0 +1,12 @@
+Array
+(
+    [user_id] => 0
+    [bus_id] => 1
+    [seat_no] => 6
+    [booking_date] => 2025-11-13
+    [route] => Karachi → Lahore
+    [status] => booked
+    [passenger_name] => asiya
+    [passenger_email] => uras@gmail.com
+    [passenger_phone] => 123456
+)
